@@ -1,0 +1,20 @@
+{
+    "geode": "6.0.0",
+    "gd": { "win": "2.2091", "android": "2.2091", "mac": "2.2091", "ios": "2.2091" },
+    "id": "neondev.neon-editor",
+    "name": "Neon Editor",
+    "version": "v1.0.0",
+    "developer": "NeonDev",
+    "description": "Neon editor redesign with a stats bar, quick tools and autosave.",
+    "tags": ["editor", "interface"],
+    "dependencies": { "geode.node-ids": ">=v1.25.0" },
+    "settings": {
+        "title-design": { "type": "title", "name": "Neon Editor" },
+        "new-design": { "type": "bool", "name": "New design", "description": "Turns the neon look on or off.", "default": true },
+        "accent-color": { "type": "color", "name": "Accent color", "default": "#00E5FF" },
+        "title-tools": { "type": "title", "name": "Editor tools" },
+        "show-hud": { "type": "bool", "name": "Stats bar", "description": "Objects, selection, zoom and session time.", "default": true },
+        "show-tools": { "type": "bool", "name": "Quick buttons", "description": "Save, reset zoom, hide UI, style, mod settings.", "default": true },
+        "autosave-minutes": { "type": "int", "name": "Autosave (minutes)", "description": "0 = off. Autosave overwrites the level, so you can no longer exit without saving those changes.", "default": 0, "min": 0, "max": 60 }
+    }
+}
